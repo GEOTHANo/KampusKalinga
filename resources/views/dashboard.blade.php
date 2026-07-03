@@ -6,7 +6,7 @@
             <!-- Stat Card 1 -->
             <div onclick="window.location.href='/incidents'" class="bg-white rounded-2xl border border-gray-200 p-5 shadow-sm cursor-pointer hover:border-[#1a6b5a] hover:shadow-md transition">
                 <div class="flex justify-between items-start">
-                    <div class="w-10 h-10 rounded-lg bg-[#1a6b5a] flex items-center justify-center text-gray-900">
+                    <div class="w-10 h-10 rounded-lg bg-[#1a6b5a] flex items-center justify-center text-white">
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
                         </svg>
@@ -346,7 +346,7 @@
                 </div>
 
                 <!-- AI Banner -->
-                <div class="bg-[#106b5a] rounded-2xl p-5 flex items-center justify-between shadow-sm text-gray-900">
+                <div class="bg-[#106b5a] rounded-2xl p-5 flex items-center justify-between shadow-sm text-white">
                     <div class="flex items-center gap-4">
                         <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center flex-shrink-0 text-[#106b5a]">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
@@ -470,7 +470,7 @@
         <div class="dash-office flex flex-col gap-6 font-sans">
 
             <!-- Office Identity Banner -->
-            <div style="background: linear-gradient(to right, #1a6b5a, #145a46);" class="rounded-2xl p-6 text-gray-900 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div style="background: linear-gradient(to right, #1a6b5a, #145a46);" class="rounded-2xl p-6 text-white shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                 <div class="flex items-center gap-4">
                     <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
                         <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -494,7 +494,7 @@
                 <!-- Total Assigned -->
                 <div class="bg-white rounded-2xl border border-gray-200 p-5 shadow-sm">
                     <div class="flex justify-between items-start">
-                        <div class="w-10 h-10 rounded-lg bg-[#1a6b5a] flex items-center justify-center text-gray-900">
+                        <div class="w-10 h-10 rounded-lg bg-[#1a6b5a] flex items-center justify-center text-white">
                             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
                         </div>
                     </div>

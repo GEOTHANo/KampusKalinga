@@ -148,78 +148,7 @@
         <!-- Right Column: Sidebar -->
         <div class="col-span-1 flex flex-col gap-6">
             
-            <!-- AI Priority Detection -->
-            <div class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
-                <div class="flex items-center gap-3 mb-4">
-                    <div class="w-8 h-8 rounded-full bg-[#106b5a] text-white flex items-center justify-center shadow-sm">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
-                    </div>
-                    <h2 class="text-base font-bold text-gray-800">AI Priority Detection</h2>
-                </div>
-
-                <p class="text-[11px] text-gray-500 font-medium mb-5 leading-relaxed">
-                    Based on your description and category, our AI estimates the following priority level:
-                </p>
-
-                <!-- Predicted Priority Box -->
-                <div class="bg-red-50 border border-red-200 rounded-xl p-4 mb-5">
-                    <div class="flex items-center justify-between mb-2">
-                        <h4 class="text-[10px] font-bold text-red-600 uppercase tracking-wider">Predicted Priority</h4>
-                        <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-bold text-red-600">
-                            <span class="w-1.5 h-1.5 rounded-full bg-red-500"></span> High
-                        </span>
-                    </div>
-                    <p class="text-[11px] text-red-500 font-medium leading-relaxed">
-                        Physical altercation incidents are typically flagged as high priority requiring immediate response.
-                    </p>
-                </div>
-
-                <!-- Confidence Score -->
-                <div class="mb-5">
-                    <div class="flex justify-between text-[11px] font-bold text-gray-700 mb-1.5">
-                        <span>Confidence Score</span>
-                        <span>87%</span>
-                    </div>
-                    <div class="w-full bg-gray-100 rounded-full h-1.5 overflow-hidden">
-                        <div class="bg-[#106b5a] h-1.5 rounded-full" style="width: 87%"></div>
-                    </div>
-                </div>
-
-                <!-- All Probability Scores -->
-                <div class="border-t border-gray-100 pt-5 mb-5">
-                    <h4 class="text-[10px] font-bold text-gray-500 uppercase tracking-wider mb-4">All Probability Scores</h4>
-                    <div class="flex flex-col gap-3">
-                        <!-- High -->
-                        <div class="flex items-center gap-3">
-                            <span class="text-[11px] font-medium text-gray-600 w-12">High</span>
-                            <div class="flex-1 bg-gray-100 rounded-full h-1.5 overflow-hidden">
-                                <div class="bg-red-500 h-1.5 rounded-full" style="width: 87%"></div>
-                            </div>
-                            <span class="text-[11px] font-medium text-gray-400 w-6 text-right">87%</span>
-                        </div>
-                        <!-- Medium -->
-                        <div class="flex items-center gap-3">
-                            <span class="text-[11px] font-medium text-gray-600 w-12">Medium</span>
-                            <div class="flex-1 bg-gray-100 rounded-full h-1.5 overflow-hidden">
-                                <div class="bg-yellow-400 h-1.5 rounded-full" style="width: 10%"></div>
-                            </div>
-                            <span class="text-[11px] font-medium text-gray-400 w-6 text-right">10%</span>
-                        </div>
-                        <!-- Low -->
-                        <div class="flex items-center gap-3">
-                            <span class="text-[11px] font-medium text-gray-600 w-12">Low</span>
-                            <div class="flex-1 bg-gray-100 rounded-full h-1.5 overflow-hidden">
-                                <div class="bg-green-500 h-1.5 rounded-full" style="width: 3%"></div>
-                            </div>
-                            <span class="text-[11px] font-medium text-gray-400 w-6 text-right">3%</span>
-                        </div>
-                    </div>
-                </div>
-
-                <p class="text-[10px] text-gray-400 font-medium leading-relaxed">
-                    AI prediction is auto-applied but can be overridden by an administrator after submission.
-                </p>
-            </div>
+            
 
             <!-- Tips for a Good Report -->
             <div class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">

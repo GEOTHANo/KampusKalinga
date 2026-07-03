@@ -742,7 +742,7 @@
             <a href="#pricing" class="nav-link">Pricing</a>
         </div>
         <div class="nav-actions">
-            <a href="{{ route('login') }}" class="btn-nav-ghost">Sign in</a>
+            <a href="{{ route('login') }}" class="btn-nav-ghost">Log in</a>
             <a href="{{ route('register') }}" class="btn-primary">
                 Get Started
                 <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>

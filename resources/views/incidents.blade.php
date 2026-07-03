@@ -5,8 +5,8 @@
         
         <!-- Status Summary Pills -->
         <div class="flex flex-wrap items-center gap-3">
-            <button class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#2e524e] text-gray-900 border border-[#2e524e] font-semibold text-sm transition hover:bg-[#23403d]">
-                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-teal-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+            <button class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#2e524e] text-white border border-[#2e524e] font-semibold text-sm transition hover:bg-[#23403d]">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
                 128 Total
             </button>
             <button class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-red-50 text-red-600 border border-red-200 font-semibold text-sm transition hover:bg-red-100">
