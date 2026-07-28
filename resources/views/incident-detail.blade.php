@@ -5,8 +5,8 @@
             role: 'office', 
             showOverrideModal: false, 
             overrideRequested: false, 
-            currentPriority: 'High', 
-            proposedPriority: 'Critical', 
+            currentPriority: 'Medium', 
+            proposedPriority: 'High', 
             overrideReason: 'The situation has escalated and requires immediate attention from higher management.' 
          }" 
          class="flex flex-col gap-6 font-sans pb-10">
@@ -91,18 +91,18 @@
                     <div>
                         <div class="flex items-center gap-2 flex-wrap mb-1">
                             <span id="incidentId" class="text-xs font-bold text-gray-500 bg-gray-100 px-2.5 py-1 rounded-md">INC-058</span>
-                            <span id="incidentStatus" class="inline-flex px-2.5 py-1 rounded-md text-[11px] font-bold bg-red-100/50 text-red-600">Open</span>
+                            <span id="incidentStatus" class="inline-flex px-2.5 py-1 rounded-md text-[11px] font-bold bg-red-100/50 text-red-600">Pending</span>
                             
                             {{-- Dynamic Priority Display --}}
                             <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold"
                                   :class="{
-                                      'bg-red-50 text-red-600': currentPriority === 'High' || currentPriority === 'Critical',
+                                      'bg-red-50 text-red-600': currentPriority === 'High',
                                       'bg-yellow-50 text-yellow-600': currentPriority === 'Medium',
                                       'bg-green-50 text-green-600': currentPriority === 'Low'
                                   }">
                                 <span class="w-1.5 h-1.5 rounded-full" 
                                       :class="{
-                                          'bg-red-500': currentPriority === 'High' || currentPriority === 'Critical',
+                                          'bg-red-500': currentPriority === 'High',
                                           'bg-yellow-500': currentPriority === 'Medium',
                                           'bg-green-500': currentPriority === 'Low'
                                       }"></span> 
@@ -206,41 +206,7 @@
                     </div>
                 </div>
 
-                {{-- AI Suggested Actions --}}
-                <div class="bg-gradient-to-br from-[#f0f9ff] to-[#e0f2fe] rounded-2xl border border-blue-100 shadow-sm p-6">
-                    <div class="flex items-center gap-2.5 mb-4">
-                        <div class="w-8 h-8 rounded-full bg-blue-500 text-gray-900 flex items-center justify-center shadow-sm flex-shrink-0">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                <rect x="4" y="4" width="16" height="16" rx="2" ry="2"/>
-                                <rect x="9" y="9" width="6" height="6"/>
-                                <line x1="9" y1="1" x2="9" y2="4"/>
-                                <line x1="15" y1="1" x2="15" y2="4"/>
-                                <line x1="9" y1="20" x2="9" y2="23"/>
-                                <line x1="15" y1="20" x2="15" y2="23"/>
-                                <line x1="20" y1="9" x2="23" y2="9"/>
-                                <line x1="20" y1="14" x2="23" y2="14"/>
-                                <line x1="1" y1="9" x2="4" y2="9"/>
-                                <line x1="1" y1="14" x2="4" y2="14"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-sm font-bold text-blue-900">AI Suggested Actions</h3>
-                        <span class="text-[10px] font-bold bg-blue-100 text-blue-600 px-2 py-0.5 rounded-full ml-auto">Auto-generated</span>
-                    </div>
-                    <ul class="text-sm text-blue-800 space-y-2.5">
-                        <li class="flex items-start gap-2">
-                            <span class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-1.5 flex-shrink-0"></span>
-                            Dispatch the nearest security personnel to the location to secure the area immediately.
-                        </li>
-                        <li class="flex items-start gap-2">
-                            <span class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-1.5 flex-shrink-0"></span>
-                            Review CCTV footage from the incident time window to identify all involved parties.
-                        </li>
-                        <li class="flex items-start gap-2">
-                            <span class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-1.5 flex-shrink-0"></span>
-                            Notify Student Affairs for immediate follow-up, mediation, and monitoring of involved students.
-                        </li>
-                    </ul>
-                </div>
+                
 
                 {{-- Official Notes & Feedback --}}
                 <div class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
@@ -308,19 +274,19 @@
                 <div class="bg-white rounded-2xl border border-gray-200 shadow-sm p-5 space-y-4">
                     <div>
                         <p class="text-[10px] font-bold text-gray-500 uppercase tracking-wider mb-1.5">Status</p>
-                        <span class="inline-flex px-3 py-1.5 rounded-lg text-xs font-bold bg-red-100/50 text-red-600">Open</span>
+                        <span class="inline-flex px-3 py-1.5 rounded-lg text-xs font-bold bg-red-100/50 text-red-600">Pending</span>
                     </div>
                     <div>
                         <p class="text-[10px] font-bold text-gray-500 uppercase tracking-wider mb-1.5">Priority</p>
                         <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold"
                               :class="{
-                                  'bg-red-50 text-red-600': currentPriority === 'High' || currentPriority === 'Critical',
+                                  'bg-red-50 text-red-600': currentPriority === 'High',
                                   'bg-yellow-50 text-yellow-600': currentPriority === 'Medium',
                                   'bg-green-50 text-green-600': currentPriority === 'Low'
                               }">
                             <span class="w-1.5 h-1.5 rounded-full" 
                                   :class="{
-                                      'bg-red-500': currentPriority === 'High' || currentPriority === 'Critical',
+                                      'bg-red-500': currentPriority === 'High',
                                       'bg-yellow-500': currentPriority === 'Medium',
                                       'bg-green-500': currentPriority === 'Low'
                                   }"></span> 
@@ -353,10 +319,11 @@
                 <div class="bg-white rounded-2xl border border-gray-200 shadow-sm p-5">
                     <h3 class="text-[11px] font-bold text-gray-500 uppercase tracking-wider mb-3">Update Status</h3>
                     <select class="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm text-gray-700 bg-gray-50 focus:outline-none focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent mb-3">
-                        <option value="open">Open</option>
-                        <option value="in_progress">In Progress</option>
+                        <option value="pending">Pending</option>
+                        <option value="accepted">Accepted</option>
+                        <option value="ongoing">Ongoing</option>
                         <option value="resolved">Resolved</option>
-                        <option value="closed">Closed</option>
+                        <option value="rejected">Rejected</option>
                     </select>
                     <button class="w-full bg-[#1a6b5a] hover:bg-[#145a46] text-white font-bold py-2.5 rounded-xl text-sm transition shadow-sm">
                         Save Changes
@@ -396,7 +363,6 @@
                             <option value="Low">Low</option>
                             <option value="Medium">Medium</option>
                             <option value="High">High</option>
-                            <option value="Critical">Critical</option>
                         </select>
                     </div>
                     <div>

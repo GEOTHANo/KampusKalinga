@@ -27,30 +27,13 @@
                         <textarea name="description" rows="4" placeholder="Describe what happened in detail — who was involved, what occurred, and any other relevant information..." class="w-full bg-[#f4f6f8] border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition resize-none" required></textarea>
                     </div>
 
-                    <!-- Category & Date/Time -->
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-                        <div>
-                            <label class="block text-sm font-bold text-gray-800 mb-1.5">Incident Category <span class="text-red-500">*</span></label>
-                            <div class="relative">
-                                <select name="type_id" class="w-full bg-[#f4f6f8] border border-gray-200 rounded-lg px-4 py-2.5 text-sm appearance-none focus:outline-none focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-gray-700" required>
-                                    <option value="" disabled selected>Select a category</option>
-                                    <option value="1">Physical Altercation</option>
-                                    <option value="2">Theft / Vandalism</option>
-                                    <option value="3">Safety Hazard</option>
-                                    <option value="4">Other</option>
-                                </select>
-                                <div class="absolute inset-y-0 right-0 flex items-center px-3 pointer-events-none text-gray-500">
-                                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg>
-                                </div>
-                            </div>
-                        </div>
-                        <div>
-                            <label class="block text-sm font-bold text-gray-800 mb-1.5">Date & Time of Incident <span class="text-red-500">*</span></label>
-                            <div class="relative">
-                                <input type="datetime-local" name="incident_datetime" class="w-full bg-[#f4f6f8] border border-gray-200 rounded-lg pl-4 pr-10 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition" required>
-                                <div class="absolute inset-y-0 right-0 flex items-center px-3 pointer-events-none text-gray-800">
-                                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                                </div>
+                    <!-- Date/Time -->
+                    <div>
+                        <label class="block text-sm font-bold text-gray-800 mb-1.5">Date & Time of Incident <span class="text-red-500">*</span></label>
+                        <div class="relative">
+                            <input type="datetime-local" name="incident_datetime" class="w-full bg-[#f4f6f8] border border-gray-200 rounded-lg pl-4 pr-10 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition" required>
+                            <div class="absolute inset-y-0 right-0 flex items-center px-3 pointer-events-none text-gray-800">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
                             </div>
                         </div>
                     </div>
@@ -109,16 +92,17 @@
                     <h2 class="text-base font-bold text-gray-800">Reporter Information</h2>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-2">
                     <div>
                         <label class="block text-sm font-bold text-gray-800 mb-1.5">Full Name</label>
-                        <input type="text" value="Juan dela Cruz" class="w-full bg-[#f4f6f8] border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition">
+                        <input type="text" value="Juan dela Cruz" class="w-full bg-[#e2e8f0] border border-gray-200 rounded-lg px-4 py-2.5 text-sm text-gray-600 focus:outline-none cursor-not-allowed" readonly>
                     </div>
                     <div>
                         <label class="block text-sm font-bold text-gray-800 mb-1.5">Student / Staff ID</label>
-                        <input type="text" value="2023-00142" class="w-full bg-[#f4f6f8] border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition">
+                        <input type="text" value="2023-00142" class="w-full bg-[#e2e8f0] border border-gray-200 rounded-lg px-4 py-2.5 text-sm text-gray-600 focus:outline-none cursor-not-allowed" readonly>
                     </div>
                 </div>
+                <p class="text-xs text-gray-500 mb-6">These fields are auto-populated from your account.</p>
 
                 <!-- Submit Anonymously Toggle -->
                 <label class="bg-[#475569] rounded-xl p-4 flex items-center gap-4 text-white shadow-sm mb-6 cursor-pointer hover:bg-slate-700 transition">

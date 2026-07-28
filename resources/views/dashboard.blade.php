@@ -345,21 +345,7 @@
                     </div>
                 </div>
 
-                <!-- AI Banner -->
-                <div class="bg-[#106b5a] rounded-2xl p-5 flex items-center justify-between shadow-sm text-white">
-                    <div class="flex items-center gap-4">
-                        <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center flex-shrink-0 text-[#106b5a]">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
-                        </div>
-                        <div>
-                            <h3 class="font-bold text-base">AI Priority Detection Active</h3>
-                            <p class="text-xs text-teal-100 mt-1 max-w-lg leading-relaxed">Our AI model has auto-classified 94% of reports with high accuracy this month. Manual review recommended for flagged incidents.</p>
-                        </div>
-                    </div>
-                    <button class="bg-white text-[#106b5a] hover:bg-gray-50 px-4 py-2 rounded-lg text-sm font-bold shadow-sm transition whitespace-nowrap">
-                        View AI Log
-                    </button>
-                </div>
+                
                 
             </div>
 

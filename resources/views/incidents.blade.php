@@ -11,11 +11,11 @@
             </button>
             <button class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-red-50 text-red-600 border border-red-200 font-semibold text-sm transition hover:bg-red-100">
                 <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-                23 Open
+                23 Pending
             </button>
             <button class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-yellow-50 text-yellow-600 border border-yellow-200 font-semibold text-sm transition hover:bg-yellow-100">
                 <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-                41 In Progress
+                41 Ongoing
             </button>
             <button class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-green-50 text-green-600 border border-green-200 font-semibold text-sm transition hover:bg-green-100">
                 <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
@@ -30,8 +30,8 @@
                     <!-- Status Tabs -->
                     <div class="inline-flex bg-white border border-gray-200 rounded-lg p-1 text-sm font-medium">
                         <button class="px-4 py-1.5 rounded-md bg-gray-100 text-gray-900 shadow-sm transition">All</button>
-                        <button class="px-4 py-1.5 rounded-md text-gray-500 hover:text-gray-900 transition">Open</button>
-                        <button class="px-4 py-1.5 rounded-md text-gray-500 hover:text-gray-900 transition">In Progress</button>
+                        <button class="px-4 py-1.5 rounded-md text-gray-500 hover:text-gray-900 transition">Pending</button>
+                        <button class="px-4 py-1.5 rounded-md text-gray-500 hover:text-gray-900 transition">Ongoing</button>
                         <button class="px-4 py-1.5 rounded-md text-gray-500 hover:text-gray-900 transition">Resolved</button>
                     </div>
 
@@ -91,7 +91,8 @@
                     </thead>
                     <tbody class="divide-y divide-gray-100">
                         
-                        <!-- Row 1 -->
+                        <!-- HIGH PRIORITY -->
+                        <!-- Row 1: INC-058 -->
                         <tr class="hover:bg-gray-50 transition">
                             <td class="px-6 py-4 text-gray-500 font-medium text-xs">INC-058</td>
                             <td class="px-6 py-4">
@@ -109,64 +110,14 @@
                                 </span>
                             </td>
                             <td class="px-6 py-4">
-                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-red-100/50 text-red-600">Open</span>
+                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-red-100/50 text-red-600">Pending</span>
                             </td>
                             <td class="px-6 py-4 text-right">
                                 <a href="/incidents/INC-058" class="text-[#1a6b5a] font-bold text-xs inline-flex items-center gap-1 hover:underline">View <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
                             </td>
                         </tr>
 
-                        <!-- Row 2 -->
-                        <tr class="hover:bg-gray-50 transition">
-                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">INC-057</td>
-                            <td class="px-6 py-4">
-                                <div class="font-semibold text-gray-900">Theft reported in Science Laboratory</div>
-                                <div class="flex items-center gap-1 text-xs text-gray-500 mt-1">
-                                    <svg class="w-3.5 h-3.5 text-red-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zM12 11.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                                    Building C, Lab 3
-                                </div>
-                            </td>
-                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">Maria Santos</td>
-                            <td class="px-6 py-4 text-gray-500 text-xs font-medium">Jun 10, 2025, 09:15 AM</td>
-                            <td class="px-6 py-4">
-                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-yellow-50 text-yellow-600">
-                                    <span class="w-1.5 h-1.5 rounded-full bg-yellow-500"></span> Medium
-                                </span>
-                            </td>
-                            <td class="px-6 py-4">
-                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-yellow-100/50 text-yellow-600">In Progress</span>
-                            </td>
-                            <td class="px-6 py-4 text-right">
-                                <a href="/incidents/INC-057" class="text-[#1a6b5a] font-bold text-xs inline-flex items-center gap-1 hover:underline">View <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-                            </td>
-                        </tr>
-
-                        <!-- Row 3 -->
-                        <tr class="hover:bg-gray-50 transition">
-                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">INC-056</td>
-                            <td class="px-6 py-4">
-                                <div class="font-semibold text-gray-900">Broken window at Main Entrance Gate</div>
-                                <div class="flex items-center gap-1 text-xs text-gray-500 mt-1">
-                                    <svg class="w-3.5 h-3.5 text-red-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zM12 11.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                                    Gate 1
-                                </div>
-                            </td>
-                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">Carlos Reyes</td>
-                            <td class="px-6 py-4 text-gray-500 text-xs font-medium">Jun 10, 2025, 08:30 AM</td>
-                            <td class="px-6 py-4">
-                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-green-50 text-green-600">
-                                    <span class="w-1.5 h-1.5 rounded-full bg-green-500"></span> Low
-                                </span>
-                            </td>
-                            <td class="px-6 py-4">
-                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-green-100/50 text-green-600">Resolved</span>
-                            </td>
-                            <td class="px-6 py-4 text-right">
-                                <a href="/incidents/INC-056" class="text-[#1a6b5a] font-bold text-xs inline-flex items-center gap-1 hover:underline">View <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-                            </td>
-                        </tr>
-
-                        <!-- Row 4 -->
+                        <!-- Row 4: INC-055 -->
                         <tr class="hover:bg-gray-50 transition">
                             <td class="px-6 py-4 text-gray-500 font-medium text-xs">INC-055</td>
                             <td class="px-6 py-4">
@@ -184,39 +135,14 @@
                                 </span>
                             </td>
                             <td class="px-6 py-4">
-                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-red-100/50 text-red-600">Open</span>
+                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-red-100/50 text-red-600">Pending</span>
                             </td>
                             <td class="px-6 py-4 text-right">
                                 <a href="/incidents/INC-055" class="text-[#1a6b5a] font-bold text-xs inline-flex items-center gap-1 hover:underline">View <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
                             </td>
                         </tr>
 
-                        <!-- Row 5 -->
-                        <tr class="hover:bg-gray-50 transition">
-                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">INC-054</td>
-                            <td class="px-6 py-4">
-                                <div class="font-semibold text-gray-900">Vandalism reported on school property</div>
-                                <div class="flex items-center gap-1 text-xs text-gray-500 mt-1">
-                                    <svg class="w-3.5 h-3.5 text-red-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zM12 11.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                                    Building B, Floor 2
-                                </div>
-                            </td>
-                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">Jose Mendoza</td>
-                            <td class="px-6 py-4 text-gray-500 text-xs font-medium">Jun 9, 2025, 06:20 PM</td>
-                            <td class="px-6 py-4">
-                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-yellow-50 text-yellow-600">
-                                    <span class="w-1.5 h-1.5 rounded-full bg-yellow-500"></span> Medium
-                                </span>
-                            </td>
-                            <td class="px-6 py-4">
-                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-yellow-100/50 text-yellow-600">In Progress</span>
-                            </td>
-                            <td class="px-6 py-4 text-right">
-                                <a href="/incidents/INC-054" class="text-[#1a6b5a] font-bold text-xs inline-flex items-center gap-1 hover:underline">View <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-                            </td>
-                        </tr>
-
-                        <!-- Row 6 -->
+                        <!-- Row 6: INC-053 -->
                         <tr class="hover:bg-gray-50 transition">
                             <td class="px-6 py-4 text-gray-500 font-medium text-xs">INC-053</td>
                             <td class="px-6 py-4">
@@ -241,7 +167,83 @@
                             </td>
                         </tr>
 
-                        <!-- Row 7 -->
+                        <!-- Row 10: INC-049 -->
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">INC-049</td>
+                            <td class="px-6 py-4">
+                                <div class="font-semibold text-gray-900">Stranger approached students near gate</div>
+                                <div class="flex items-center gap-1 text-xs text-gray-500 mt-1">
+                                    <svg class="w-3.5 h-3.5 text-red-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zM12 11.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                                    Gate 1
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">Mark Reyes</td>
+                            <td class="px-6 py-4 text-gray-500 text-xs font-medium">Jun 6, 2025, 06:45 PM</td>
+                            <td class="px-6 py-4">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-red-50 text-red-600">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-red-500"></span> High
+                                </span>
+                            </td>
+                            <td class="px-6 py-4">
+                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-red-100/50 text-red-600">Pending</span>
+                            </td>
+                            <td class="px-6 py-4 text-right">
+                                <a href="/incidents/INC-049" class="text-[#1a6b5a] font-bold text-xs inline-flex items-center gap-1 hover:underline">View <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                            </td>
+                        </tr>
+
+                        <!-- MEDIUM PRIORITY -->
+                        <!-- Row 2: INC-057 -->
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">INC-057</td>
+                            <td class="px-6 py-4">
+                                <div class="font-semibold text-gray-900">Theft reported in Science Laboratory</div>
+                                <div class="flex items-center gap-1 text-xs text-gray-500 mt-1">
+                                    <svg class="w-3.5 h-3.5 text-red-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zM12 11.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                                    Building C, Lab 3
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">Maria Santos</td>
+                            <td class="px-6 py-4 text-gray-500 text-xs font-medium">Jun 10, 2025, 09:15 AM</td>
+                            <td class="px-6 py-4">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-yellow-50 text-yellow-600">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-yellow-500"></span> Medium
+                                </span>
+                            </td>
+                            <td class="px-6 py-4">
+                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-yellow-100/50 text-yellow-600">Ongoing</span>
+                            </td>
+                            <td class="px-6 py-4 text-right">
+                                <a href="/incidents/INC-057" class="text-[#1a6b5a] font-bold text-xs inline-flex items-center gap-1 hover:underline">View <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                            </td>
+                        </tr>
+
+                        <!-- Row 5: INC-054 -->
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">INC-054</td>
+                            <td class="px-6 py-4">
+                                <div class="font-semibold text-gray-900">Vandalism reported on school property</div>
+                                <div class="flex items-center gap-1 text-xs text-gray-500 mt-1">
+                                    <svg class="w-3.5 h-3.5 text-red-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zM12 11.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                                    Building B, Floor 2
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">Jose Mendoza</td>
+                            <td class="px-6 py-4 text-gray-500 text-xs font-medium">Jun 9, 2025, 06:20 PM</td>
+                            <td class="px-6 py-4">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-yellow-50 text-yellow-600">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-yellow-500"></span> Medium
+                                </span>
+                            </td>
+                            <td class="px-6 py-4">
+                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-yellow-100/50 text-yellow-600">Ongoing</span>
+                            </td>
+                            <td class="px-6 py-4 text-right">
+                                <a href="/incidents/INC-054" class="text-[#1a6b5a] font-bold text-xs inline-flex items-center gap-1 hover:underline">View <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                            </td>
+                        </tr>
+
+                        <!-- Row 7: INC-052 -->
                         <tr class="hover:bg-gray-50 transition">
                             <td class="px-6 py-4 text-gray-500 font-medium text-xs">INC-052</td>
                             <td class="px-6 py-4">
@@ -259,14 +261,40 @@
                                 </span>
                             </td>
                             <td class="px-6 py-4">
-                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-yellow-100/50 text-yellow-600">In Progress</span>
+                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-yellow-100/50 text-yellow-600">Ongoing</span>
                             </td>
                             <td class="px-6 py-4 text-right">
                                 <a href="/incidents/INC-052" class="text-[#1a6b5a] font-bold text-xs inline-flex items-center gap-1 hover:underline">View <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
                             </td>
                         </tr>
 
-                        <!-- Row 8 -->
+                        <!-- LOW PRIORITY -->
+                        <!-- Row 3: INC-056 -->
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">INC-056</td>
+                            <td class="px-6 py-4">
+                                <div class="font-semibold text-gray-900">Broken window at Main Entrance Gate</div>
+                                <div class="flex items-center gap-1 text-xs text-gray-500 mt-1">
+                                    <svg class="w-3.5 h-3.5 text-red-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zM12 11.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                                    Gate 1
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">Carlos Reyes</td>
+                            <td class="px-6 py-4 text-gray-500 text-xs font-medium">Jun 10, 2025, 08:30 AM</td>
+                            <td class="px-6 py-4">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-green-50 text-green-600">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-green-500"></span> Low
+                                </span>
+                            </td>
+                            <td class="px-6 py-4">
+                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-green-100/50 text-green-600">Resolved</span>
+                            </td>
+                            <td class="px-6 py-4 text-right">
+                                <a href="/incidents/INC-056" class="text-[#1a6b5a] font-bold text-xs inline-flex items-center gap-1 hover:underline">View <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                            </td>
+                        </tr>
+
+                        <!-- Row 8: INC-051 -->
                         <tr class="hover:bg-gray-50 transition">
                             <td class="px-6 py-4 text-gray-500 font-medium text-xs">INC-051</td>
                             <td class="px-6 py-4">
@@ -291,7 +319,7 @@
                             </td>
                         </tr>
 
-                        <!-- Row 9 -->
+                        <!-- Row 9: INC-050 -->
                         <tr class="hover:bg-gray-50 transition">
                             <td class="px-6 py-4 text-gray-500 font-medium text-xs">INC-050</td>
                             <td class="px-6 py-4">
@@ -309,35 +337,10 @@
                                 </span>
                             </td>
                             <td class="px-6 py-4">
-                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-red-100/50 text-red-600">Open</span>
+                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-red-100/50 text-red-600">Pending</span>
                             </td>
                             <td class="px-6 py-4 text-right">
                                 <a href="/incidents/INC-050" class="text-[#1a6b5a] font-bold text-xs inline-flex items-center gap-1 hover:underline">View <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-                            </td>
-                        </tr>
-
-                        <!-- Row 10 -->
-                        <tr class="hover:bg-gray-50 transition">
-                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">INC-049</td>
-                            <td class="px-6 py-4">
-                                <div class="font-semibold text-gray-900">Stranger approached students near gate</div>
-                                <div class="flex items-center gap-1 text-xs text-gray-500 mt-1">
-                                    <svg class="w-3.5 h-3.5 text-red-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zM12 11.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                                    Gate 1
-                                </div>
-                            </td>
-                            <td class="px-6 py-4 text-gray-500 font-medium text-xs">Mark Reyes</td>
-                            <td class="px-6 py-4 text-gray-500 text-xs font-medium">Jun 6, 2025, 06:45 PM</td>
-                            <td class="px-6 py-4">
-                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-red-50 text-red-600">
-                                    <span class="w-1.5 h-1.5 rounded-full bg-red-500"></span> High
-                                </span>
-                            </td>
-                            <td class="px-6 py-4">
-                                <span class="inline-flex px-3 py-1 rounded-md text-[11px] font-bold bg-red-100/50 text-red-600">Open</span>
-                            </td>
-                            <td class="px-6 py-4 text-right">
-                                <a href="/incidents/INC-049" class="text-[#1a6b5a] font-bold text-xs inline-flex items-center gap-1 hover:underline">View <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
                             </td>
                         </tr>
 

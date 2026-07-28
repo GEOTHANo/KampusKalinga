@@ -43,13 +43,7 @@
             </div>
         </div>
 
-        <!-- Info Banner -->
-        <div class="bg-white rounded-2xl border border-gray-200 p-4 shadow-sm flex items-center gap-3">
-            <div class="w-8 h-8 rounded-full bg-[#f0fdf9] flex items-center justify-center text-[#1a6b5a] flex-shrink-0 border border-[#1a6b5a]/20">
-                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-            </div>
-            <p class="text-xs text-gray-600 font-medium">These locations appear in the <strong>Location on Campus</strong> dropdown when reporting an incident. Add or manage rooms and areas below.</p>
-        </div>
+    
 
         <!-- Locations Grid -->
         <div id="locationsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
@@ -85,34 +79,39 @@
 
             <div class="p-6 space-y-5">
                 <div>
-                    <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Location / Room Name <span class="text-red-500">*</span></label>
-                    <input type="text" id="newLocName"
-                        class="block w-full px-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50"
-                        placeholder="e.g. Room A1, Main Gymnasium, Science Lab 2">
-                </div>
-                <div>
-                    <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Category <span class="text-red-500">*</span></label>
-                    <div class="relative">
-                        <select id="newLocCategory"
-                            class="block w-full pl-3 pr-10 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50 appearance-none cursor-pointer">
-                            <option value="" disabled selected>Select a category</option>
-                            <option value="Classroom">Classroom</option>
-                            <option value="Laboratory">Laboratory</option>
-                            <option value="Facility">Facility</option>
-                            <option value="Office">Office</option>
-                            <option value="Gate / Entrance">Gate / Entrance</option>
-                            <option value="Outdoor Area">Outdoor Area</option>
-                        </select>
-                        <div class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none text-gray-500">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg>
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Building / Area</label>
+                    <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Building <span class="text-red-500">*</span></label>
                     <input type="text" id="newLocBuilding"
                         class="block w-full px-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50"
-                        placeholder="e.g. Building A, Main Campus">
+                        placeholder="e.g. CCE Building, Gymnasium">
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Floor <span class="text-red-500">*</span></label>
+                        <input type="text" id="newLocFloor"
+                            class="block w-full px-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50"
+                            placeholder="e.g. 2nd Floor, Ground">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Room <span class="text-red-500">*</span></label>
+                        <input type="text" id="newLocRoom"
+                            class="block w-full px-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50"
+                            placeholder="e.g. Room 203, Laboratory A">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Description</label>
+                    <input type="text" id="newLocDescription"
+                        class="block w-full px-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50"
+                        placeholder="Additional location notes or landmarks">
+                </div>
+
+                <div class="pt-2">
+                    <label class="flex items-center gap-2 cursor-pointer">
+                        <input type="checkbox" id="newLocIsActive" class="w-4 h-4 text-[#1a6b5a] bg-gray-100 border-gray-300 rounded focus:ring-[#1a6b5a] focus:ring-2 cursor-pointer" checked>
+                        <span class="text-sm font-medium text-gray-600">Active Location</span>
+                    </label>
                 </div>
                 <div id="addLocError" class="hidden text-sm text-red-600 font-medium bg-red-50 border border-red-100 px-4 py-2.5 rounded-lg"></div>
             </div>
@@ -244,9 +243,11 @@
         // Add Location Modal
         // ============================
         function openAddLocationModal() {
-            document.getElementById('newLocName').value     = '';
-            document.getElementById('newLocCategory').value = '';
             document.getElementById('newLocBuilding').value = '';
+            document.getElementById('newLocFloor').value = '';
+            document.getElementById('newLocRoom').value = '';
+            document.getElementById('newLocDescription').value = '';
+            document.getElementById('newLocIsActive').checked = true;
             document.getElementById('addLocError').classList.add('hidden');
             document.getElementById('addLocError').textContent = '';
 
@@ -256,7 +257,7 @@
             setTimeout(() => {
                 modal.classList.remove('opacity-0');
                 inner.classList.remove('scale-95');
-                document.getElementById('newLocName').focus();
+                document.getElementById('newLocBuilding').focus();
             }, 10);
         }
 
@@ -269,33 +270,42 @@
         }
 
         function saveLocation() {
-            const name     = (document.getElementById('newLocName').value || '').trim();
-            const category = document.getElementById('newLocCategory').value;
             const building = (document.getElementById('newLocBuilding').value || '').trim();
+            const floor    = (document.getElementById('newLocFloor').value || '').trim();
+            const room     = (document.getElementById('newLocRoom').value || '').trim();
+            const desc     = (document.getElementById('newLocDescription').value || '').trim();
+            const isActive = document.getElementById('newLocIsActive').checked;
             const errEl    = document.getElementById('addLocError');
 
             // Validation
-            if (!name) {
-                errEl.textContent = 'Location / Room name is required.';
+            if (!building) {
+                errEl.textContent = 'Building is required.';
                 errEl.classList.remove('hidden');
-                document.getElementById('newLocName').focus();
+                document.getElementById('newLocBuilding').focus();
                 return;
             }
-            if (!category) {
-                errEl.textContent = 'Please select a category.';
+            if (!floor) {
+                errEl.textContent = 'Floor is required.';
                 errEl.classList.remove('hidden');
+                document.getElementById('newLocFloor').focus();
+                return;
+            }
+            if (!room) {
+                errEl.textContent = 'Room is required.';
+                errEl.classList.remove('hidden');
+                document.getElementById('newLocRoom').focus();
                 return;
             }
 
             const locations = getLocations();
-            if (locations.find(l => l.name.toLowerCase() === name.toLowerCase())) {
-                errEl.textContent = 'A location with this name already exists.';
+            if (locations.find(l => (l.name || '').toLowerCase() === room.toLowerCase() && (l.building || '').toLowerCase() === building.toLowerCase())) {
+                errEl.textContent = 'A room with this name already exists in this building.';
                 errEl.classList.remove('hidden');
                 return;
             }
 
             const newId = locations.length > 0 ? Math.max(...locations.map(l => l.id)) + 1 : 1;
-            locations.push({ id: newId, name, category, building: building || 'Main Campus' });
+            locations.push({ id: newId, name: room, category: 'Facility', building: building, floor: floor, description: desc, is_active: isActive });
             saveLocations(locations);
             closeAddLocationModal();
 

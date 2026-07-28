@@ -404,41 +404,41 @@
                     </div>
                     <div class="photo-btn-text">
                         <input type="file" id="photoInput" class="field-input" accept="image/*" style="display:none;" onchange="previewPhoto(event)">
-                        <button type="button" class="photo-btn" onclick="document.getElementById('photoInput').click()">Upload photo</button>
+                        <button type="button" class="photo-btn" onclick="document.getElementById('photoInput').click()">Upload school logo</button>
                         <span class="photo-hint">JPG, PNG or GIF · Max 2MB · Optional</span>
                     </div>
                 </div>
 
-                <!-- Name row -->
-                <div class="field-row">
-                    <div class="field-group">
-                        <label class="field-label" for="first_name">First Name</label>
-                        <div class="field-wrap">
-                            <span class="field-icon">
-                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-                            </span>
-                            <input type="text" id="first_name" name="first_name" class="field-input" placeholder="Juan" required>
-                        </div>
-                    </div>
-                    <div class="field-group">
-                        <label class="field-label" for="last_name">Last Name</label>
-                        <div class="field-wrap">
-                            <span class="field-icon">
-                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-                            </span>
-                            <input type="text" id="last_name" name="last_name" class="field-input" placeholder="Dela Cruz" required>
-                        </div>
+                <!-- School Name -->
+                <div class="field-group">
+                    <label class="field-label" for="name">School Name</label>
+                    <div class="field-wrap">
+                        <span class="field-icon">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                        </span>
+                        <input type="text" id="name" name="name" class="field-input" placeholder="e.g. University of Mindanao" required>
                     </div>
                 </div>
 
-                <!-- Email -->
-                <div class="field-group">
-                    <label class="field-label" for="email">Email Address</label>
-                    <div class="field-wrap">
-                        <span class="field-icon">
-                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                        </span>
-                        <input type="email" id="email" name="email" class="field-input" placeholder="juan@kampus.edu.ph" required>
+                <!-- Contact Info row -->
+                <div class="field-row">
+                    <div class="field-group">
+                        <label class="field-label" for="email">Email Address</label>
+                        <div class="field-wrap">
+                            <span class="field-icon">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </span>
+                            <input type="email" id="email" name="email" class="field-input" placeholder="admin@school.edu" required>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label class="field-label" for="phone">Phone Number</label>
+                        <div class="field-wrap">
+                            <span class="field-icon">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </span>
+                            <input type="text" id="phone" name="phone" class="field-input" placeholder="(Optional)">
+                        </div>
                     </div>
                 </div>
 

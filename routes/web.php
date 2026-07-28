@@ -15,6 +15,7 @@ Route::view('users', 'users')->name('users');
 Route::view('offices', 'offices')->name('offices');
 Route::view('campus-map', 'campus-map')->name('campus-map');
 Route::view('analytics', 'analytics')->name('analytics');
+Route::view('activity-logs', 'activity-logs')->name('activity-logs');
 Route::view('settings', 'settings')->name('settings');
 
 // require __DIR__.'/settings.php'; // Temporarily disabled — needs auth/db

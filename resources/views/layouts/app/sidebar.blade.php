@@ -25,6 +25,7 @@
         body.role-schoolpersonnel .nav-offices,
         body.role-schoolpersonnel .nav-map,
         body.role-schoolpersonnel .nav-analytics,
+        body.role-schoolpersonnel .nav-activity,
         body.role-schoolpersonnel .dash-cards,
         body.role-schoolpersonnel .dash-graphs,
         body.role-schoolpersonnel .dash-recent { display: none !important; }
@@ -35,6 +36,7 @@
         body.role-student .nav-offices,
         body.role-student .nav-map,
         body.role-student .nav-analytics,
+        body.role-student .nav-activity,
         body.role-student .dash-cards,
         body.role-student .dash-graphs,
         body.role-student .dash-recent { display: none !important; }
@@ -43,6 +45,7 @@
         body.role-office .nav-users,
         body.role-office .nav-offices,
         body.role-office .nav-analytics,
+        body.role-office .nav-activity,
         body.role-office .nav-report,
         body.role-office .nav-report-top,
         body.role-office .dash-cards,
@@ -57,6 +60,10 @@
         /* Users page: SuperAdmin sees admin-only view; others see all-users view */
         body.role-superadmin .users-all-view { display: none !important; }
         body:not(.role-superadmin) .superadmin-users-view { display: none !important; }
+
+        /* Activity Logs page: SuperAdmin sees admin activity; Admin sees all users activity */
+        body.role-superadmin .admin-activity-view { display: none !important; }
+        body:not(.role-superadmin) .superadmin-activity-view { display: none !important; }
 
         /* Campus Location: Office role cannot add locations */
         body.role-office .campus-location-add-btn { display: none !important; }
@@ -196,6 +203,15 @@
                         <line x1="6" y1="20" x2="6" y2="14" />
                     </svg>
                     <span>Analytics</span>
+                </a>
+                <a href="{{ route('activity-logs') }}"
+                    class="kk-nav-item nav-activity {{ request()->routeIs('activity-logs') ? 'active' : '' }}" wire:navigate>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="kk-nav-icon">
+                        <path d="M12 8v4l3 3" />
+                        <circle cx="12" cy="12" r="10" />
+                    </svg>
+                    <span>Activity Logs</span>
                 </a>
                 <a href="{{ route('settings') }}"
                     class="kk-nav-item nav-settings {{ request()->routeIs('settings') ? 'active' : '' }}" wire:navigate>

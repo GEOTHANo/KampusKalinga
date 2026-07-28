@@ -58,22 +58,7 @@
                             class="w-full bg-[#f8f9fa] border border-gray-200 rounded-lg px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition">
                     </div>
                     <div>
-                        <label class="block text-xs font-bold text-gray-700 mb-1.5">Role</label>
-                        <div class="relative">
-                            <select
-                                class="w-full bg-[#f8f9fa] border border-gray-200 rounded-lg px-4 py-2 text-sm appearance-none focus:outline-none focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-gray-700">
-                                <option value="admin" selected>Administrator</option>
-                                <option value="staff">Staff</option>
-                                <option value="security">Security</option>
-                            </select>
-                            <div
-                                class="absolute inset-y-0 right-0 flex items-center px-3 pointer-events-none text-gray-500">
-                                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <path d="m6 9 6 6 6-6" />
-                                </svg>
-                            </div>
-                        </div>
+                        
                     </div>
                     <div>
                         <label class="block text-xs font-bold text-gray-700 mb-1.5">Contact Number</label>

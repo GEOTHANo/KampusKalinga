@@ -12,10 +12,10 @@ return new class extends Migration {
     {
         Schema::create('tenants', function (Blueprint $table) {
             $table->id('tenant_id');
-            $table->string('name');
-            $table->string('email');
-            $table->string('phone')->nullable();
-            $table->string('subscription_status')->default('active');
+            $table->string('name', 100);
+            $table->string('email', 100);
+            $table->string('phone', 20)->nullable();
+            $table->enum('subscription_status', ['active', 'inactive', 'expired', 'suspended'])->default('active');
             $table->timestamp('subscription_end_at')->nullable();
             $table->timestamps();
         });
@@ -23,18 +23,18 @@ return new class extends Migration {
         Schema::create('offices', function (Blueprint $table) {
             $table->id('office_id');
             $table->foreignId('tenant_id')->constrained('tenants', 'tenant_id')->onDelete('cascade');
-            $table->string('office_name');
-            $table->string('office_head')->nullable();
-            $table->string('email')->nullable();
-            $table->string('status')->default('active');
+            $table->string('office_name', 100);
+            $table->string('office_head', 100)->nullable();
+            $table->string('email', 100)->nullable();
+            $table->enum('status', ['active', 'inactive'])->default('active');
             $table->timestamps();
         });
 
         Schema::table('users', function (Blueprint $table) {
             $table->foreignId('tenant_id')->nullable()->constrained('tenants', 'tenant_id')->onDelete('cascade');
-            $table->string('id_number')->nullable();
-            $table->string('role')->default('user');
-            $table->string('account_status')->default('active');
+            $table->string('id_number', 20)->nullable();
+            $table->enum('role', ['student', 'school_personnel', 'admin', 'superadmin'])->default('student');
+            $table->enum('account_status', ['active', 'inactive', 'suspended'])->default('active');
             $table->timestamp('last_active')->nullable();
             $table->foreignId('office_id')->nullable()->constrained('offices', 'office_id')->onDelete('set null');
         });
@@ -42,10 +42,10 @@ return new class extends Migration {
         Schema::create('locations', function (Blueprint $table) {
             $table->id('location_id');
             $table->foreignId('tenant_id')->constrained('tenants', 'tenant_id')->onDelete('cascade');
-            $table->string('building');
-            $table->string('floor')->nullable();
-            $table->string('room')->nullable();
-            $table->text('description')->nullable();
+            $table->string('building', 50);
+            $table->string('floor', 20);
+            $table->string('room', 20);
+            $table->string('description', 255)->nullable();
             $table->boolean('is_active')->default(true);
             $table->timestamps();
         });
@@ -53,44 +53,34 @@ return new class extends Migration {
         Schema::create('incident_types', function (Blueprint $table) {
             $table->id('type_id');
             $table->foreignId('tenant_id')->constrained('tenants', 'tenant_id')->onDelete('cascade');
-            $table->string('type_name');
-            $table->text('description')->nullable();
-            $table->string('default_priority')->default('low');
+            $table->string('type_name', 50);
+            $table->string('description', 255)->nullable();
             $table->foreignId('office_id')->nullable()->constrained('offices', 'office_id')->onDelete('set null');
             $table->boolean('is_active')->default(true);
-            $table->string('building')->nullable();
             $table->timestamps();
         });
 
         Schema::create('incidents', function (Blueprint $table) {
             $table->id('incident_id');
             $table->foreignId('tenant_id')->constrained('tenants', 'tenant_id')->onDelete('cascade');
-            $table->string('incident_code')->unique();
-            $table->foreignId('reporter_id')->nullable()->constrained('users')->onDelete('set null');
-            $table->foreignId('type_id')->nullable()->constrained('incident_types', 'type_id')->onDelete('set null');
-            $table->foreignId('location_id')->nullable()->constrained('locations', 'location_id')->onDelete('set null');
-            $table->string('location_details')->nullable();
-            $table->string('title');
+            $table->string('incident_code', 20)->unique();
+            $table->foreignId('reporter_id')->constrained('users', 'user_id')->onDelete('cascade');
+            $table->foreignId('type_id')->constrained('incident_types', 'type_id')->onDelete('cascade');
+            $table->foreignId('location_id')->constrained('locations', 'location_id')->onDelete('cascade');
+            $table->text('location_details')->nullable();
+            $table->string('title', 200);
             $table->text('description');
-            $table->dateTime('incident_datetime');
-            $table->string('priority');
-            $table->decimal('ai_confidence_score', 5, 2)->nullable();
+            $table->timestamp('incident_datetime');
+            $table->enum('priority', ['High', 'Medium', 'Low']);
             $table->decimal('ai_probability_high', 5, 2)->nullable();
             $table->decimal('ai_probability_medium', 5, 2)->nullable();
             $table->decimal('ai_probability_low', 5, 2)->nullable();
             $table->boolean('is_manually_overridden')->default(false);
             $table->text('manual_override_reason')->nullable();
-            $table->string('status')->default('open');
+            $table->enum('status', ['Pending', 'Accepted', 'Ongoing', 'Resolved', 'Rejected'])->default('Pending');
+            $table->boolean('is_confidential')->default(false);
             $table->timestamp('reported_at')->useCurrent();
             $table->timestamp('resolved_at')->nullable();
-            $table->string('classification_method')->nullable();
-            $table->boolean('is_confidential')->default(false);
-            $table->foreignId('user_id')->nullable()->constrained('users')->onDelete('set null'); // Assigned to
-
-            // Priority Override additions
-            $table->string('proposed_priority')->nullable();
-            $table->string('override_status')->nullable(); // pending_approval, approved, rejected
-
             $table->timestamps();
         });
 
@@ -98,9 +88,10 @@ return new class extends Migration {
             $table->id('update_id');
             $table->foreignId('tenant_id')->constrained('tenants', 'tenant_id')->onDelete('cascade');
             $table->foreignId('incident_id')->constrained('incidents', 'incident_id')->onDelete('cascade');
-            $table->string('previous_status');
-            $table->string('new_status');
-            $table->text('remarks')->nullable();
+            $table->enum('previous_status', ['Pending', 'Accepted', 'Ongoing', 'Resolved', 'Rejected'])->nullable();
+            $table->enum('new_status', ['Pending', 'Accepted', 'Ongoing', 'Resolved', 'Rejected']);
+            $table->text('update_message')->nullable();
+            $table->foreignId('updated_by')->constrained('users', 'user_id')->onDelete('cascade');
             $table->timestamps();
         });
 
@@ -108,9 +99,9 @@ return new class extends Migration {
             $table->id('attachment_id');
             $table->foreignId('tenant_id')->constrained('tenants', 'tenant_id')->onDelete('cascade');
             $table->foreignId('incident_id')->constrained('incidents', 'incident_id')->onDelete('cascade');
-            $table->string('file_url');
-            $table->string('file_type');
-            $table->string('file_name');
+            $table->string('file_url', 255);
+            $table->enum('file_type', ['image', 'video', 'document']);
+            $table->string('mime_type', 50);
             $table->timestamp('uploaded_at')->useCurrent();
             $table->timestamps();
         });
@@ -118,22 +109,31 @@ return new class extends Migration {
         Schema::create('notifications', function (Blueprint $table) {
             $table->id('notification_id');
             $table->foreignId('tenant_id')->constrained('tenants', 'tenant_id')->onDelete('cascade');
-            $table->foreignId('user_id')->constrained('users')->onDelete('cascade');
-            $table->foreignId('incident_id')->nullable()->constrained('incidents', 'incident_id')->onDelete('cascade');
-            $table->string('title');
+            $table->foreignId('user_id')->constrained('users', 'user_id')->onDelete('cascade');
+            $table->foreignId('incident_id')->nullable()->constrained('incidents', 'incident_id')->onDelete('set null');
+            $table->string('title', 100);
             $table->text('message');
+            $table->enum('type', ['status_update', 'assignment', 'priority_change', 'reminder']);
             $table->boolean('is_read')->default(false);
             $table->timestamps();
         });
 
         Schema::create('activity_logs', function (Blueprint $table) {
             $table->id('log_id');
+            $table->foreignId('user_id')->constrained('users', 'user_id')->onDelete('cascade');
             $table->foreignId('tenant_id')->constrained('tenants', 'tenant_id')->onDelete('cascade');
-            $table->foreignId('user_id')->nullable()->constrained('users')->onDelete('set null');
-            $table->string('action');
-            $table->text('description')->nullable();
-            $table->ipAddress('ip_address')->nullable();
             $table->foreignId('related_incident_id')->nullable()->constrained('incidents', 'incident_id')->onDelete('set null');
+            $table->enum('action', ['login', 'logout', 'submit_report', 'update_status', 'override_priority', 'manage_user', 'export_data']);
+            $table->text('description');
+            $table->string('ip_address', 45)->nullable();
+            $table->timestamps();
+        });
+
+        Schema::create('category_keywords', function (Blueprint $table) {
+            $table->id('keyword_id');
+            $table->foreignId('tenant_id')->constrained('tenants', 'tenant_id')->onDelete('cascade');
+            $table->foreignId('type_id')->constrained('incident_types', 'type_id')->onDelete('cascade');
+            $table->string('keyword', 50);
             $table->timestamps();
         });
     }
@@ -143,6 +143,7 @@ return new class extends Migration {
      */
     public function down(): void
     {
+        Schema::dropIfExists('category_keywords');
         Schema::dropIfExists('activity_logs');
         Schema::dropIfExists('notifications');
         Schema::dropIfExists('attachments');

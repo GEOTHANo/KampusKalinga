@@ -334,30 +334,38 @@
             
             <div class="p-6 overflow-y-auto grow">
                 <form class="space-y-5">
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-                        <div>
-                            <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">First Name</label>
-                            <input type="text" class="block w-full px-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50" placeholder="e.g. Juan">
-                        </div>
-                        <div>
-                            <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Last Name</label>
-                            <input type="text" class="block w-full px-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50" placeholder="e.g. Dela Cruz">
-                        </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Full Name <span class="text-red-500">*</span></label>
+                        <input type="text" class="block w-full px-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50" placeholder="e.g. Maria Santos">
                     </div>
 
                     <div>
-                        <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Email Address</label>
+                        <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Email Address <span class="text-red-500">*</span></label>
                         <input type="email" class="block w-full px-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50" placeholder="user@kampus.edu.ph">
                     </div>
 
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                         <div>
-                            <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Role</label>
+                            <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Password <span class="text-red-500">*</span></label>
+                            <input type="password" class="block w-full px-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50" placeholder="••••••••">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">ID Number</label>
+                            <input type="text" class="block w-full px-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50" placeholder="e.g. 2023-0001">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Role <span class="text-red-500">*</span></label>
                             <div class="relative">
                                 <select class="block w-full pl-3 pr-10 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50 appearance-none cursor-pointer">
                                     <option value="" disabled selected>Select Role</option>
                                     <option value="student">Student</option>
-                                    <option value="personnel">School Personnel</option>
+                                    <option value="guidance">Guidance</option>
+                                    <option value="clinic">Clinic</option>
+                                    <option value="security">Security</option>
+                                    <option value="maintenance">Maintenance</option>
                                     <option value="admin">Admin</option>
                                 </select>
                                 <div class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none text-gray-500">
@@ -366,16 +374,18 @@
                             </div>
                         </div>
                         <div>
-                            <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">ID Number (Optional)</label>
-                            <input type="text" class="block w-full px-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50" placeholder="e.g. 2023-0001">
+                            <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Account Status</label>
+                            <div class="relative">
+                                <select class="block w-full pl-3 pr-10 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50 appearance-none cursor-pointer">
+                                    <option value="active" selected>Active</option>
+                                    <option value="inactive">Inactive</option>
+                                    <option value="suspended">Suspended</option>
+                                </select>
+                                <div class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none text-gray-500">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg>
+                                </div>
+                            </div>
                         </div>
-                    </div>
-
-                    <div class="pt-2">
-                        <label class="flex items-center gap-2 cursor-pointer">
-                            <input type="checkbox" class="w-4 h-4 text-[#1a6b5a] bg-gray-100 border-gray-300 rounded focus:ring-[#1a6b5a] focus:ring-2 cursor-pointer" checked>
-                            <span class="text-sm font-medium text-gray-600">Send welcome email with login instructions</span>
-                        </label>
                     </div>
                 </form>
             </div>

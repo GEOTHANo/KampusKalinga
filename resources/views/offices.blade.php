@@ -163,22 +163,28 @@
                         placeholder="e.g. Guidance Office">
                 </div>
                 <div>
-                    <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Email Address</label>
-                    <input type="email"
-                        class="block w-full px-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50"
-                        placeholder="e.g. guidance@kampuskalinga.edu">
-                </div>
-                <div>
-                    <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Head / Manager</label>
+                    <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Office Head</label>
                     <input type="text"
                         class="block w-full px-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50"
                         placeholder="e.g. Juan dela Cruz">
                 </div>
                 <div>
-                    <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Building</label>
-                    <input type="text"
+                    <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Email</label>
+                    <input type="email"
                         class="block w-full px-3 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50"
-                        placeholder="e.g. Main Admin Building">
+                        placeholder="e.g. guidance@kampuskalinga.edu">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Status</label>
+                    <div class="relative">
+                        <select class="block w-full pl-3 pr-10 py-2.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#1a6b5a] focus:border-transparent transition text-sm text-gray-800 font-medium bg-gray-50/50 appearance-none cursor-pointer">
+                            <option value="active" selected>Active</option>
+                            <option value="inactive">Inactive</option>
+                        </select>
+                        <div class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none text-gray-500">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg>
+                        </div>
+                    </div>
                 </div>
             </div>
 
